@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Как это устроено — ИК-симфония</title>
+<style>
+  * { box-sizing: border-box; }
+  body { background:linear-gradient(160deg,#171722 0%,#101018 100%); color:#eaeaf2;
+         font-family:'Segoe UI',sans-serif; margin:0; }
+  .wrap { max-width:900px; margin:0 auto; padding:0 4vw; }
+  header { display:flex; align-items:center; gap:20px; padding:16px 0; border-bottom:1px solid #2c2c40; }
+  header .name { font-weight:700; font-size:17px; }
+  header .name a { color:#eaeaf2; text-decoration:none; }
+  header nav { margin-left:auto; display:flex; gap:18px; font-size:14px; }
+  header nav a { color:#c9cede; text-decoration:none; }
+  header nav a:hover { color:#8fb4e8; }
+  h1 { font-size:30px; margin:26px 0 14px; }
+  .step { display:flex; gap:16px; margin:16px 0; }
+  .step::before { counter-increment: s; content: counter(s);
+    background:#5a8fdc33; color:#8fb4e8; width:34px; height:34px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; font-weight:700; flex:none; }
+  .steps { counter-reset: s; }
+  .step div { font-size:14.5px; color:#c9cede; line-height:1.55; }
+  .step b { color:#eaeaf2; }
+  .note { background:#1d1d2b; border:1px solid #2c2c40; border-radius:14px; padding:16px 18px;
+          font-size:13.5px; color:#b9bfd2; line-height:1.6; margin:22px 0; }
+  footer { padding:22px 0 34px; color:#8a90a8; font-size:12.5px; border-top:1px solid #2c2c40; margin-top:26px; }
+  footer a { color:#8fb4e8; }
+</style></head><body>
+<div class="wrap">
+<header><span class="name"><a href="index.html">ИК-симфония</a></span>
+  <nav><a href="index.html">Молекулы</a><a href="how.html">Как это устроено</a>
+       <a href="glossary.html">Словарь</a></nav></header>
+<h1>Как это устроено</h1>
+<div class="steps">
+  <div class="step"><div><b>Квантово-химический расчёт</b> (ORCA BP86/DEF2-SVP): частоты,
+  интенсивности и векторы смещений каждой полосы.</div></div>
+  <div class="step"><div><b>Структура</b>: функциональные группы и звёзды Татевского
+  (атом с ближайшим окружением); полосы привязываются к группам по кинетическому вкладу атомов.</div></div>
+  <div class="step"><div><b>Вертикали</b>: полосы одной группы в одной области спектра
+  образуют аккорды; фраза «арпеджио → удар» делает состав аккорда слышимым.</div></div>
+  <div class="step"><div><b>Форма из структуры</b>: порядок вступлений — обход молекулярного графа;
+  водородные связи звучат глиссандо, димеры — каноном; реприза — «спектр целиком».</div></div>
+  <div class="step"><div><b>Оркестр и гармония</b>: карта «группа → инструмент» выведена из физики
+  колебаний; строй гибридный — характеристические области честно (микротоны), лес отпечатков — в лад.</div></div>
+  <div class="step"><div><b>Разнообразие с контролем</b>: линейка вариантов формируется рубрикатором
+  из свойств молекулы; похожие варианты расходятся за счёт смены маршрута обхода — до публикации.</div></div>
+</div>
+<div class="note">Чем этот проект отличается от «Голосов молекул»: там полосы спектра
+«растворены» в стилевой мелодии для широкого круга слушателей. Здесь полосы сами являются
+мелодическим материалом, оркестровка назначается по химии, а форма растёт из структуры —
+поэтому проект адресован в первую очередь химикам по образованию. Каждый звук прослеживается
+до полосы, атомов и фрагментов.</div>
+<footer>IR Symphony — проект Виктора Искалина. Спутник:
+<a href="https://yosich1951.github.io/golosamolekul/">«Голоса молекул»</a>. 2026</footer>
+</div></body></html>
