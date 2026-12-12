@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>ИК-симфония — спектр и структура молекулы становятся оркестровой партитурой</title>
+<style>
+  * { box-sizing: border-box; }
+  body { background:linear-gradient(160deg,#171722 0%,#101018 100%); color:#eaeaf2;
+         font-family:'Segoe UI',sans-serif; margin:0; padding:0; }
+  .hero { padding:64px 8vw 40px; background:radial-gradient(1200px 400px at 70% -10%, #2a2a44 0%, transparent 70%); }
+  h1 { font-size:44px; margin:0 0 10px; font-weight:700; }
+  h1 em { color:#8fb4e8; font-style:normal; }
+  .tag { font-size:19px; color:#c9cede; max-width:820px; line-height:1.5; }
+  .tag b { color:#fff; }
+  .aud { margin-top:14px; font-size:14px; color:#9aa0b8; }
+  .aud b { color:#c9cede; }
+  section { padding:36px 8vw; }
+  h2 { font-size:24px; margin:0 0 18px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:18px; }
+  .card { background:#1d1d2b; border:1px solid #2c2c40; border-radius:16px; padding:22px;
+          text-decoration:none; color:#eaeaf2; display:block; transition:transform .15s, border-color .15s; }
+  .card:hover { transform:translateY(-3px); border-color:#4a5a8a; }
+  .card h3 { margin:0 0 8px; font-size:20px; color:#8fb4e8; }
+  .card p { margin:6px 0; font-size:14px; color:#b9bfd2; line-height:1.5; }
+  .chips { margin-top:12px; display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { font-size:12px; border:1px solid #34344a; border-radius:14px; padding:3px 10px; color:#c0c4d8; }
+  .listen { margin-top:14px; font-size:14px; color:#8fb4e8; font-weight:600; }
+  .steps { counter-reset: s; }
+  .step { display:flex; gap:16px; margin:14px 0; }
+  .step::before { counter-increment: s; content: counter(s);
+    background:#5a8fdc33; color:#8fb4e8; width:34px; height:34px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; font-weight:700; flex:none; }
+  .step div { font-size:14.5px; color:#c9cede; line-height:1.5; }
+  .step b { color:#eaeaf2; }
+  .gloss { font-size:13.5px; color:#b9bfd2; line-height:1.7; }
+  .gloss b { color:#eaeaf2; }
+  footer { padding:28px 8vw 40px; color:#8a90a8; font-size:12.5px; line-height:1.6;
+           border-top:1px solid #2c2c40; }
+  footer a { color:#8fb4e8; }
+</style></head><body>
+<div class="hero">
+  <h1>ИК-симфония</h1>
+  <div class="tag">Инфракрасный спектр и структура молекулы становятся <b>оркестровой партитурой</b>:
+  функциональные группы — персонажи с инструментами, водородные связи и димеры — разработка,
+  а музыкальная форма растёт из обхода молекулярного графа.</div>
+  <div class="aud">Проект для <b>химиков по образованию</b>: каждый звук прослеживается до полосы
+  спектра и атомов; ничего случайного. Спутник проекта <b>«Голоса молекул»</b>, где те же спектры
+  звучат для широкого круга слушателей.</div>
+</div>
+
+<section>
+  <h2>Молекулы</h2>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section>
+  <h2>Как это устроено</h2>
+  <div class="steps">
+    <div class="step"><div><b>Квантово-химический расчёт</b> (ORCA BP86/DEF2-SVP): частоты,
+    интенсивности и векторы смещений каждой полосы.</div></div>
+    <div class="step"><div><b>Структура</b>: функциональные группы и звёзды Татевского
+    (атом с ближайшим окружением); полосы привязываются к группам по кинетическому вкладу атомов.</div></div>
+    <div class="step"><div><b>Вертикали</b>: полосы одной группы в одной области спектра
+    образуют аккорды; фраза «арпеджио → удар» делает состав аккорда слышимым.</div></div>
+    <div class="step"><div><b>Форма из структуры</b>: порядок вступлений — обход молекулярного графа;
+    водородные связи звучат глиссандо, димеры — каноном; реприза — «спектр целиком».</div></div>
+    <div class="step"><div><b>Оркестр и гармония</b>: карта «группа → инструмент» выведена из физики
+    колебаний; строй гибридный — характеристические области честно (микротоны), лес отпечатков — в лад.</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Словарь терминов</h2>
+  <div class="gloss">
+    <b>Вертикаль</b> — аккорд из полос одной группы в одной области спектра.<br>
+    <b>Отпечатки</b> — плотная область ниже 1500 см⁻¹; квантуется в лад, чтобы лес звучал, а не гудел.<br>
+    <b>Тоника</b> — главный музыкальный центр; её задаёт сильнейшая характеристическая полоса.<br>
+    <b>Экспозиция</b> — группы вступают по порядку обхода структуры. <b>Разработка</b> — взаимодействия
+    как события. <b>Реприза</b> — все моды одновременно. <b>Кода</b> — затухание по времени жизни полос.
+  </div>
+</section>
+
+<footer>
+  Расчёты: ORCA 6.1.1 BP86/DEF2-SVP (собственные); партитура — детерминированный конвейер на Python;
+  оркестровые сэмплы — MuseScore General (свободная лицензия).<br>
+  IR Symphony — проект Виктора Искалина; спутник «Голосов молекул»
+  (<a href="https://yosich1951.github.io/golosamolekul/">yosich1951.github.io/golosamolekul</a>), 2026.
+</footer>
+<script>
+const MOLS = [{"href": "salicylic/index.html", "name": "Салициловая кислота", "desc": "Ароматическая кислота: внутримолекулярная водородная связь звучит глиссандо-спуском, карбоксильный димер — каноном двух голосов.", "facts": ["42 полос", "7 вариантов", "водородная связь", "ароматическое кольцо", "симметрия"], "n_variants": 7}, {"href": "acetone/index.html", "name": "Ацетон", "desc": "Лёгкая летучая молекула с симметрией: две метильные группы и карбонил в минималистичных фактурах.", "facts": ["23 полос", "4 вариантов", "симметрия"], "n_variants": 4}];
+const el = document.getElementById('cards');
+for (const m of MOLS) {
+  const a = document.createElement('a');
+  a.className = 'card'; a.href = m.href;
+  a.innerHTML = '<h3>' + m.name + '</h3>' +
+    '<p>' + m.desc + '</p>' +
+    '<div class="chips">' + m.facts.map(f => '<span class="chip">' + f + '</span>').join('') + '</div>' +
+    '<div class="listen">Слушать ' + m.n_variants + ' вариантов →</div>';
+  el.appendChild(a);
+}
+</script></body></html>
