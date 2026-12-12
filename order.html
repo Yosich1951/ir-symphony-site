@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Заказать — ИК-симфония</title>
+<style>
+  * { box-sizing: border-box; }
+  body { background:linear-gradient(160deg,#171722 0%,#101018 100%); color:#eaeaf2;
+         font-family:'Segoe UI',sans-serif; margin:0; }
+  .wrap { max-width:900px; margin:0 auto; padding:0 4vw; }
+  header { display:flex; align-items:center; gap:20px; padding:16px 0; border-bottom:1px solid #2c2c40; }
+  header .name { font-weight:700; font-size:17px; }
+  header .name a { color:#eaeaf2; text-decoration:none; }
+  header nav { margin-left:auto; display:flex; gap:18px; font-size:14px; }
+  header nav a { color:#c9cede; text-decoration:none; }
+  header nav a:hover { color:#8fb4e8; }
+  h2 { font-size:26px; margin:26px 0 14px; }
+  p, li { font-size:14.5px; color:#c9cede; line-height:1.65; }
+  li b { color:#eaeaf2; }
+  a { color:#8fb4e8; }
+  .note { background:#1d1d2b; border:1px solid #2c2c40; border-radius:14px; padding:16px 18px;
+          font-size:13.5px; color:#b9bfd2; line-height:1.6; margin:20px 0; }
+  footer { padding:22px 0 34px; color:#8a90a8; font-size:12.5px; border-top:1px solid #2c2c40; margin-top:26px; }
+  footer a { color:#8fb4e8; }
+</style></head><body>
+<div class="wrap">
+<header><span class="name"><a href="index.html">ИК-симфония</a></span>
+  <nav><a href="index.html">Молекулы</a><a href="how.html">Как это устроено</a>
+       <a href="glossary.html">Словарь</a><a href="order.html">Заказать</a>
+       <a href="https://yosich1951.github.io/golosamolekul/" target="_blank">Голоса молекул ↗</a></nav></header>
+<h2>Заказать ИК-симфонию молекулы</h2>
+<p>Проект для химиков: каждый звук прослеживается до полосы спектра, атомов
+и функциональных групп. Пришлите <b>название молекулы</b> и — по возможности —
+её структуру (SMILES, mol-файл) или готовый квантово-химический расчёт.
+Вы получите:</p>
+<ul>
+<li><b>оркестровую сонату</b> своей молекулы: группы — персонажи с инструментами,
+полосы — сами мелодические голоса;</li>
+<li><b>линейку вариантов звучания</b> (3–10 «настроений»), сформированную рубрикатором
+из свойств именно вашей молекулы — с контролем непохожести;</li>
+<li><b>плеер с подсветкой</b>: звучащая нота подсвечивает полосу спектра и атомы
+на структурной формуле;</li>
+<li><b>пояснительную записку</b>: какая полоса в какой момент звучит и почему;</li>
+<li>все файлы: WAV, MIDI, отчёты прослеживаемости.</li>
+</ul>
+<p>И просьба: расскажите пару слов о вашей молекуле — чем она для вас
+примечательна? Характер молекулы и ваш рассказ подскажут драматургию
+и названия вариантов.</p>
+<p>Срок: <b>1–2 дня</b> после расчёта.</p>
+<p>Почта: <a href="mailto:viktor-iskalin@yandex.ru">viktor-iskalin@yandex.ru</a></p>
+<div class="note">Технические подробности: для привязки полос к фрагментам нужен
+квантово-химический расчёт частот (ORCA BP86/DEF2-SVP) — считаем на своей машине
+по вашей структуре, либо принимаем ваш готовый расчёт (ORCA/Gaussian).
+Экспериментальный ИК-спектр (JCAMP-DX) пригодится для сверки.</div>
+<footer>IR Symphony — проект Виктора Искалина. Спутник:
+<a href="https://yosich1951.github.io/golosamolekul/">«Голоса молекул»</a>. 2026</footer>
+</div></body></html>
